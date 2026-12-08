@@ -20,8 +20,8 @@ classifiers = [
 dependencies = ["mcp[cli]>=1.3.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/governance"
-Repository = "https://github.com/CSOAI-ORG/meok-eu-ai-act-art-26-fria-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-eu-ai-act-art-26-fria-mcp"
 
 [project.scripts]
 meok-eu-ai-act-art-26-fria-mcp = "server:main"
